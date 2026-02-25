@@ -5,22 +5,47 @@
     <meta name="viewport" content="width=device-width">
     <title>Horoscope</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
+    <style>
+  .black-box {
+    border: 2px solid black;
+    padding: 5px;
+    display: inline-block;
+  }
+  </style>
+
   </head>
   <body>
 
   <h1>Get your Horoscope:</h1>
+    <text>Name:</text>
+  <input type="text" id="name"></input>
 
-  <input type="text" id="name">
-
-  <button id="startButton">Go!</button>
-
-  <div id="sign"></div>
-
+  <div id = "mySelectBox"></div>
+  
   <img id="image">
 
   <div id="message"></div>
 
-  <script src="script.js"></script>
+  <label for="month-select"> Your Birthday Month(1-12):</label>
     
+  <select id="month-select" name="month-select"></select>
+  
+  <label for="birthday-select"> Your Birthday Day(1-31):</label>
+    
+  <select id="birthday-select" name="birthday-select"></select>
+
+  <br>
+  <br>
+
+  <button id="startButton">Get your horoscope!</button>
+
+  <div id = "sign"></div>
+
+  <div id = "advice"></div>
+
+  <div id = "day-check"></div>
+
+
+  <script src="script.js"></script>
   </body>
 </html>

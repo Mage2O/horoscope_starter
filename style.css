@@ -1,5 +1,10 @@
 /* add your css classes here */
 
 body { 
-  background: yellow; 
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  background: #000000 url("images/stars.jpg") no-repeat center center fixed;
+  background-size: cover; 
+  color: white;
 }
